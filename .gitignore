@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Data (large files — add selectively)
+data/frames/
+data/raw_reviews/*.mp4
+data/raw_reviews/*.mkv
+data/raw_reviews/*.avi
+
+# Keep small data files
+!data/raw_reviews/.gitkeep
+!data/subtitles/.gitkeep
+!data/processed/.gitkeep
+!data/frames/.gitkeep
+
+# Model caches
+.cache/
+*.pt
+*.bin
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
